@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #030405; color: #e7e9e9; font-family: Arial, sans-serif; }
+body { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 18px; }
+.stage { position: relative; width: min(1120px, 96vw); aspect-ratio: 16 / 9; overflow: hidden; background: #030405; border: 1px solid #22282a; box-shadow: 0 20px 80px #000; }
+canvas { display: block; width: 100%; height: 100%; }
+.overlay { position: absolute; inset: 0; display: flex; justify-content: space-between; align-items: flex-start; padding: 18px 22px; pointer-events: none; }
+.tag { color: rgba(220,228,229,.56); font: 10px "Courier New", monospace; letter-spacing: .24em; }
+.tag.right { letter-spacing: .12em; }
+.controls { width: min(1120px, 96vw); display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+button { padding: 10px 15px; border: 1px solid #3c4548; background: #111719; color: #e8eeee; font: 12px "Courier New", monospace; cursor: pointer; }
+button:hover:not(:disabled) { background: #263033; }
+button:disabled { opacity: .4; cursor: not-allowed; }
+#status { margin: 0 0 0 5px; color: #8a9699; font: 11px "Courier New", monospace; letter-spacing: .08em; }
+@media (max-width: 600px) { body { padding: 8px; } .overlay { padding: 11px; } .tag { font-size: 8px; } }
